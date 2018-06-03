@@ -15,6 +15,6 @@ Mnemonics:
 | `ByteString` | `Data.ByteString.Lazy.Char8` | | `Str.Pol.Latin1` | ✓ | ✓ | | Latin-1
 | `ByteString` | `Data.ByteString.Lazy.Utf8` | | `Str.Pol.Unicode` | ✓ | ✓ | | Unicode (UTF-8)
 | `Text` | `Data.Text` | | `Str.Qos.Unicode` | | ✓ | ✓ | Unicode (UTF-16)
-| `Text` | `Data.Text.Lazy` | | `Str.Qol.Unicode` | | ✓ | ✓ | Unicode (UTF-16)
+| `Text` | `Data.Text.Lazy` | | `Str.Qol.Unicode` | | ✓ | | Unicode (UTF-16)
 | `ShortByteString` | `Data.ByteString.Short` | | `Str.Qas.Binary` | | | ✓ | Binary
 | `ShortText` | `Data.Text.Short` | | `Str.Qas.Unicode` | | | ✓ | Unicode (UTF-8)
