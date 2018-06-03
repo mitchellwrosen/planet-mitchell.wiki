@@ -22,7 +22,7 @@ Mnemonics:
 Same table but with lazy types removed:
 
 | Type (hackage) | Module (hackage) | Type (mitchell-stdlib) | Module (mitchell-stdlib) | Pinned | Supports slicing | Character set 
-|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | `ByteString` | `Data.ByteString` | | `Str.Po.Binary` | ✓ | ✓ | Binary
 | `ByteString` | `Data.ByteString.Base16` | | `Str.Po.Hexadecimal` | ✓ | ✓ | Hexadecimal
 | `ByteString` | `Data.ByteString.Char8` | | `Str.Po.Latin1` | ✓ | ✓ | Latin-1
