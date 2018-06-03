@@ -18,3 +18,15 @@ Mnemonics:
 | `Text` | `Data.Text.Lazy` | | `Str.Qol.Unicode` | | ✓ | | Unicode (UTF-16)
 | `ShortByteString` | `Data.ByteString.Short` | | `Str.Qas.Binary` | | | ✓ | Binary
 | `ShortText` | `Data.Text.Short` | | `Str.Qas.Unicode` | | | ✓ | Unicode (UTF-8)
+
+Same table but with lazy types removed:
+
+| Type (hackage) | Module (hackage) | Type (mitchell-stdlib) | Module (mitchell-stdlib) | Pinned | Supports slicing | Character set 
+|---|---|---|---|---|---|---|---|
+| `ByteString` | `Data.ByteString` | | `Str.Po.Binary` | ✓ | ✓ | Binary
+| `ByteString` | `Data.ByteString.Base16` | | `Str.Po.Hexadecimal` | ✓ | ✓ | Hexadecimal
+| `ByteString` | `Data.ByteString.Char8` | | `Str.Po.Latin1` | ✓ | ✓ | Latin-1
+| `ByteString` | `Data.ByteString.UTF8` | | `Str.Po.Unicode` | ✓ | ✓ | Unicode (UTF-8)
+| `Text` | `Data.Text` | | `Str.Qo.Unicode` | | ✓ | Unicode (UTF-16)
+| `ShortByteString` | `Data.ByteString.Short` | | `Str.Qa.Binary` | | | Binary
+| `ShortText` | `Data.Text.Short` | | `Str.Qa.Unicode` | | | Unicode (UTF-8)
